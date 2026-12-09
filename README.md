@@ -2,7 +2,7 @@
 
 Predicts which telecom customers are likely to leave, and why, so a business can contact them before they go.
 
-**Live app:** [add your Streamlit link here]
+**Live app:** [https://customer-churn-prediction-rfjkhzib3xzs78skakfszo.streamlit.app/]
 
 ## Problem
 Keeping an existing customer costs less than finding a new one. This project predicts churn from customer details such as contract type, tenure and monthly charges.
